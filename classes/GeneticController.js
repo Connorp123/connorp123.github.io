@@ -63,6 +63,7 @@ export class GeneticController {
     // Part 2: Evaluate the fitness of each element of the population and build a mating pool.
     evaluatePopulation({scoredPopulation}) {
         this.totalFitness = 0;
+        this.matingPool   = [];
 
         scoredPopulation.forEach(monkey => {
             this.totalFitness += monkey.fitness;
@@ -75,12 +76,6 @@ export class GeneticController {
         let justScores  = scoredPopulation.map(i => Number(i.fitness));
         this.avgFitness = (this.totalFitness / scoredPopulation.length);
         this.maxFitness = Math.max(...justScores);
-
-        console.log("Generation:", this.sharedState.generations.length);
-        console.log("Total Fitness:", this.totalFitness.toFixed(3));
-        console.log("Average Fitness:", this.avgFitness.toFixed(3));
-        console.log("Best:", this.maxFitness.toFixed(3));
-        console.log("---------------------------------------------------------------------------");
     }
 
     crossOver({parentA, parentB}) {
@@ -106,7 +101,7 @@ export class GeneticController {
         let parentA;
         let parentB;
         let child;
-        let randomParent = () => Math.round(Math.random() * this.matingPool.length);
+        let randomParent = () => Math.floor(Math.random() * this.matingPool.length);
         for (let n = 0; n < this.populationSize; n++) {
             parentA = this.matingPool[randomParent()];
             parentB = this.matingPool[randomParent()];

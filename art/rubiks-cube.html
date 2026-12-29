@@ -19,21 +19,18 @@
 
     <!-- SEO -->
     <meta charset="UTF-8">
-    <title>Connor Peace - Interactive Rubik's Cube Simulator</title>
+    <title>Interactive Rubik's Cube in Three.js – Connor Peace</title>
+    <meta name="description" content="Watch a 3D Rubik's Cube turn itself into vertical stripes, and drag to see it from any angle. Built with Three.js.">
     <link rel="canonical" href="https://connorpeace.com/art/rubiks-cube">
     <meta property="og:image" content="./../img/profile.png"/>
     <meta name="viewport" content="width=device-width">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Interactive Rubik's Cube in Three.js">
+    <meta property="og:url" content="https://connorpeace.com/art/rubiks-cube">
+    <meta name="twitter:card" content="summary_large_image">
 
     <!-- Styles -->
     <link rel="stylesheet" href="../css/gallery.css">
-
-    <!-- p5 -->
-    <script
-        src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"
-        integrity="sha512-bcfltY+lNLlNxz38yBBm/HLaUB1gTV6I0e+fahbF9pS6roIdzUytozWdnFV8ZnM6cSAG5EbmO0ag0a/fLZSG4Q=="
-        crossorigin="anonymous"
-        referrerpolicy="no-referrer">
-    </script>
 
     <!-- Helpers -->
 
@@ -49,11 +46,7 @@
     </script>
 
     <!-- Sketch -->
-    <script type="module">
-        import { galleryPageTemplate } from "./js/00-gallery-page-template.js";
-
-        new p5(galleryPageTemplate, "sketch");
-    </script>
+    <script type="module" src="./js/rubiks-cube.js"></script>
 </head>
 
 <body>
@@ -70,10 +63,15 @@
     </div>
     <div class="main-content">
         <div class="info">
-            <h1>Rubik's Cube Simulator</h1>
-            <p>An interactive, simulated Rubik's cube using Three.JS</p>
-            <p>Haven't been able to get this to work for my new website format, so check it out <a
-                href="../wip/rubiks-cube">here</a></p>
+            <h1>Interactive Rubik's Cube in Three.js</h1>
+            <p>
+                This simulated Rubik's Cube starts solved, then plays 17 moves that end in vertical stripes. Drag to look
+                around it, and scroll or pinch to zoom.
+            </p>
+            <p>
+                It's built with Three.js. The cube is 27 separate blocks. To turn a side, the sketch attaches the
+                eight outer blocks to the one in the middle and rotates that one.
+            </p>
             <a id="show-sketch-controls">Controls</a>
         </div>
         <div class="sketch" id="sketch">
