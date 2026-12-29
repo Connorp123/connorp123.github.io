@@ -1,13 +1,7 @@
-Sitemap: https://connorpeace.com/sitemap.xml
 User-agent: *
 Disallow: /archive/
 Disallow: /art/00-gallery-page-template
-Disallow: /classes/
 Disallow: /dailies/
-Disallow: /helpers/
-Disallow: /rnd/
-Disallow: /sass/
-Disallow: /scripts/
-Disallow: /static/
-Disallow: /tools
 Disallow: /wip/
+
+Sitemap: https://connorpeace.com/sitemap.xml
