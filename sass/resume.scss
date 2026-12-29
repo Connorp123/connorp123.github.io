@@ -3,26 +3,46 @@
 body {
   margin: 0;
   padding: 10px;
-  text-align: center;
   background-color: #D1D1D1;
 
   .back-button {
     position: static;
-    text-align: left;
 
     a {
       font-size: 20px;
     }
   }
 
+  main {
+    max-width: 800px;
+    margin: 20px auto 60px;
+  }
+
   h1 {
     font-size: 40px;
   }
 
-  iframe {
-    margin-bottom: 200px;
-    width: 90%;
-    height: 1200px;
-    border: none;
+  h2 {
+    margin: 40px 0 10px;
+    font-size: 30px;
+  }
+
+  h3 {
+    margin: 25px 0 5px;
+    font-family: $font-medium;
+    font-size: 20px;
+  }
+
+  p, li {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  ul {
+    padding-left: 25px;
+  }
+
+  .dates {
+    margin: 0;
   }
 }
