@@ -19,10 +19,37 @@
 
     <!-- SEO -->
     <meta charset="UTF-8">
-    <title>Connor Peace's Personal Website</title>
+    <title>Connor Peace – Software Engineer and p5.js Artist</title>
+    <meta name="description" content="Interactive p5.js sketches and pen-plotter art by Connor Peace, a software engineer in Los Angeles. Browse the gallery or read the resume.">
     <link rel="canonical" href="https://connorpeace.com">
-    <meta property="og:image" content="./img/profile.png"/>
+    <meta property="og:image" content="https://connorpeace.com/static/img/profile.png">
     <meta name="viewport" content="width=device-width">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Connor Peace – Software Engineer and p5.js Artist">
+    <meta property="og:url" content="https://connorpeace.com">
+    <meta name="twitter:card" content="summary">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "mainEntity": {
+            "@type": "Person",
+            "name": "Connor Peace",
+            "url": "https://connorpeace.com",
+            "image": "https://connorpeace.com/static/img/profile.png",
+            "jobTitle": "Software Engineer",
+            "homeLocation": {
+                "@type": "City",
+                "name": "Los Angeles"
+            },
+            "description": "Connor Peace is a software engineer in Los Angeles who makes interactive art with p5.js, including browser sketches and work for a pen plotter.",
+            "sameAs": [
+                "https://github.com/Connorp123",
+                "https://editor.p5js.org/Connorp123/sketches"
+            ]
+        }
+    }
+    </script>
 
     <!-- p5 -->
     <script
@@ -55,9 +82,13 @@
     <!-- Intro Block -->
     <div class="intro">
         <div class="img-container">
-            <img src="static/img/profile.png" alt="picture of me"/>
+            <img src="static/img/profile.webp" alt="Portrait of Connor Peace" width="300" height="300"/>
         </div>
         <h1>Hi! I'm Connor Peace</h1>
+        <p>
+            I'm a software engineer in Los Angeles who makes interactive art with p5.js, from sketches you can play
+            with in your browser to pieces for my pen plotter. The code for this site is on <a href="https://github.com/Connorp123">my GitHub</a>.
+        </p>
         <p>
             Welcome to my site! It's written in HTML with Sass for styling, and the majority of my site
             contains p5.js sketches that I made for fun. I originally wanted to use a modern stack, but chose this
