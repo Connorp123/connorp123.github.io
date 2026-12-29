@@ -34,6 +34,7 @@ export const word_vomit = (p) => {
     p.setup = () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("Colorful words fly out from wherever you click, then spin and fall.");
         wordManager = new WordManager({
             p:            p,
             state:        state,

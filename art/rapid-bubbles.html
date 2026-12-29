@@ -19,10 +19,15 @@
 
     <!-- SEO -->
     <meta charset="UTF-8">
-    <title>Connor Peace - Rapid Bubbles</title>
+    <title>Growing Concentric Circles in p5.js – Connor Peace</title>
+    <meta name="description" content="Press and hold, and circles grow like a blown bubble. Move the mouse to start a new one, or press B to show one circle at a time.">
     <link rel="canonical" href="https://connorpeace.com/art/rapid-bubbles">
     <meta property="og:image" content="./../img/profile.png"/>
     <meta name="viewport" content="width=device-width">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Growing Concentric Circles in p5.js">
+    <meta property="og:url" content="https://connorpeace.com/art/rapid-bubbles">
+    <meta name="twitter:card" content="summary_large_image">
 
     <!-- Styles -->
     <link rel="stylesheet" href="../css/gallery.css">
@@ -72,12 +77,16 @@
     </div>
     <div class="main-content">
         <div class="info">
-            <h1>Concentric Circles</h1>
-            <p>Initially, I had the default "bubble mode" only showing one circle at a time. I wanted to mimic the
-                feeling of
-                blowing a bubble with your mouse. After playing around with it, I decided I liked it better without
-                background
-                re-draw, allowing you to create your own overlapping concentric circles.</p>
+            <h1>Growing Concentric Circles in p5.js</h1>
+            <p>
+                Initially, I had the default "bubble mode" only showing one circle at a time. I wanted to mimic the
+                feeling of blowing a bubble with your mouse. After playing around with it, I decided I liked it
+                better without background re-draw, allowing you to create your own overlapping concentric circles.
+            </p>
+            <p>
+                While you hold the mouse button down, the sketch draws a circle 10 pixels wider every frame. Move
+                more than 20 pixels away and it starts a new set in a new color.
+            </p>
             <a id="show-sketch-controls">Controls</a>
         </div>
         <div class="sketch" id="sketch">

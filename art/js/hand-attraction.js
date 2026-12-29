@@ -26,6 +26,7 @@ export const hand_attraction = (p) => {
     p.setup = () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("Colored dots chase your hand over your webcam video, once you click to start.");
         canvas.mouseClicked(startSketch);
         p.frameRate(60);
         p.textAlign(p.CENTER, p.CENTER);

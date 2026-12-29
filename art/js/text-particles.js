@@ -35,6 +35,7 @@ export const text_particles = (p) => {
         // Creates the canvas
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("Words made of colored particles that scatter away from the cursor and drift back into place.");
 
         // Calculate the font size
         p.textAlign(p.CENTER, p.CENTER);

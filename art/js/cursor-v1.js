@@ -19,6 +19,7 @@ export const cursor_v1 = (p) => {
     p.setup = () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("A trail of colored dots follows a little behind the cursor on a black canvas.");
         p.frameRate(fps);
         cursor = new Cursor(p);
     };

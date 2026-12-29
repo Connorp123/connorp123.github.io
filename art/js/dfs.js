@@ -23,6 +23,7 @@ export const dfs = (p) => {
     p.setup = () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p, () => p.redraw());
+        p.describe("A maze with a yellow current square, gray visited squares and a green goal. The stack of squares still to try is written below it.");
         p.frameRate(FRAME_RATE);
         init();
         p.noLoop();

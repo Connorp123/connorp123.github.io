@@ -13,6 +13,7 @@ export const attraction = (p) => {
     p.setup = () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("Colored balls chase the cursor around a black canvas and bounce off its edges.");
         p.frameRate(60);
 
         walkers.push(new Walker(p.mouseX, p.mouseY, 20));

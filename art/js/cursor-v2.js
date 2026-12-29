@@ -10,6 +10,7 @@ export const cursor_v2 = (p) => {
     p.setup = () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("Ten small colored dots swarm around the cursor on a black canvas.");
         for (let i = 0; i < numWalkers; i++) {
             walkers.push(new Walker(p.mouseX, p.mouseY));
             console.log("hi");
