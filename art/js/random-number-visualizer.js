@@ -9,6 +9,7 @@ export const random_number_visualizer = (p) => {
     p.setup = () => {
         myCanvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("A grid of dots in random colors, with a count of how many are on screen in the top right corner.");
         p.noStroke();
         p.textSize(100);
         p.textAlign(p.RIGHT, p.TOP);

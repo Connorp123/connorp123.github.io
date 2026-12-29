@@ -14,6 +14,7 @@ export const rapid_bubbles = (p) => {
     p.setup = () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("Sets of thin concentric circles grow outward from the cursor while the mouse button is held down.");
         p.frameRate(45);
         p.background(0);
         p.noFill();

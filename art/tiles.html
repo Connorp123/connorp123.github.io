@@ -19,10 +19,15 @@
 
     <!-- SEO -->
     <meta charset="UTF-8">
-    <title>Connor Peace - Gradient Tiles Using Perlin Noise</title>
+    <title>Perlin Noise Gradient Tiles in p5.js – Connor Peace</title>
+    <meta name="description" content="A 10 by 10 grid of tiles fills with colors that drift through Perlin noise, then empties one tile at a time.">
     <link rel="canonical" href="https://connorpeace.com/art/tiles">
     <meta property="og:image" content="./../img/profile.png"/>
     <meta name="viewport" content="width=device-width">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Perlin Noise Gradient Tiles in p5.js">
+    <meta property="og:url" content="https://connorpeace.com/art/tiles">
+    <meta name="twitter:card" content="summary_large_image">
 
     <!-- Styles -->
     <link rel="stylesheet" href="../css/gallery.css">
@@ -70,8 +75,13 @@
     </div>
     <div class="main-content">
         <div class="info">
-            <h1>Pleasing Tile Pattern</h1>
+            <h1>Perlin Noise Gradient Tiles in p5.js</h1>
             <p>Tiles colored with Perlin noise slowly disappearing and re-appearing.</p>
+            <p>
+                The sketch fills or clears one tile of a 10 by 10 grid each frame. A tile's red, green and blue come
+                from three separate points in the noise. Those points move only 0.005 between tiles, so neighbors
+                are close in color and the grid looks like a gradient.
+            </p>
             <a id="show-sketch-controls">Controls</a>
         </div>
         <div class="sketch" id="sketch">

@@ -134,6 +134,7 @@ body {
   letter-spacing: 1px;
   text-align: left;
   padding-right: 20px;
+  min-width: 0;
 }
 .main-content .info h1 {
   font-family: "Rubik-Light";
@@ -142,6 +143,14 @@ body {
 }
 .main-content .info p {
   font-size: 20px;
+}
+.main-content .info pre {
+  font-size: 14px;
+  letter-spacing: 0;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #E2E0F5;
+  overflow-x: auto;
 }
 .main-content #sketch {
   justify-self: end;

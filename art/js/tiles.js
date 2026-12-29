@@ -35,6 +35,7 @@ export const tiles = (p, isMini = false) => {
     p.setup = () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p, () => recreateSquares());
+        p.describe("A 10 by 10 grid of tiles fills with slowly shifting colors, then empties one tile at a time.");
         p.frameRate(45);
         p.background(0);
 

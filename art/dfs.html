@@ -19,10 +19,15 @@
 
     <!-- SEO -->
     <meta charset="UTF-8">
-    <title>Connor Peace - Depth-First Search Visualization</title>
+    <title>Depth-First Search Maze Visualization – Connor Peace</title>
+    <meta name="description" content="Step through depth-first search one click at a time, and watch the stack and visited squares as it finds its way through a maze.">
     <link rel="canonical" href="https://connorpeace.com/art/dfs">
     <meta property="og:image" content="./../img/profile.png"/>
     <meta name="viewport" content="width=device-width">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Depth-First Search Maze Visualization">
+    <meta property="og:url" content="https://connorpeace.com/art/dfs">
+    <meta name="twitter:card" content="summary_large_image">
 
     <!-- Styles -->
     <link rel="stylesheet" href="../css/gallery.css">
@@ -70,7 +75,20 @@
     </div>
     <div class="main-content">
         <div class="info">
-            <h1>Depth-First Search Visualization</h1>
+            <h1>Depth-First Search Maze Visualization</h1>
+            <p>
+                Depth-first search explores a maze by following one path as far as it goes, then backing up to the
+                last turn it hasn't tried.
+            </p>
+            <p>
+                This p5.js sketch takes one step per click. Yellow is the current square, gray squares have been
+                visited, and green is the goal.
+            </p>
+            <p>
+                Squares still to try wait on a stack, and the last one added goes first, so the search tries right,
+                then left, down and up. Open it in fullscreen to see the stack ("Storage") and every visited square
+                listed under the maze.
+            </p>
             <a id="show-sketch-controls">Controls</a>
         </div>
         <div class="sketch" id="sketch">

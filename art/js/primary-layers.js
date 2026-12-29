@@ -21,6 +21,7 @@ export const primary_layers = (p) => {
     p.setup = () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("A photo of colorful buildings appears row by row, first in red, then with blue added, then in full color.");
         p.background(0);
         if (!autoRun) {
             p.fill(255);

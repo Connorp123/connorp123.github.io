@@ -21,6 +21,7 @@ export const temp_viz = (p) => {
     p.setup = async () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("A line chart of the daily high and low temperatures in Seattle, one year at a time. Highs are red and lows are blue.");
         canvas.mouseClicked(() => allAtOnce = !allAtOnce);
         tempData = splitIntoYears(input);
         console.log(tempData);

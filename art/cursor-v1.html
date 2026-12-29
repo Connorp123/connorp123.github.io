@@ -19,10 +19,15 @@
 
     <!-- SEO -->
     <meta charset="UTF-8">
-    <title>Connor Peace - Natural Cursor Trail</title>
+    <title>p5.js Cursor Trail with Perlin Noise – Connor Peace</title>
+    <meta name="description" content="A p5.js cursor trail with colors from Perlin noise and dot sizes from randomGaussian(), drawn a beat behind the cursor so it moves naturally.">
     <link rel="canonical" href="https://connorpeace.com/art/cursor-v1">
     <meta property="og:image" content="./../img/profile.png"/>
     <meta name="viewport" content="width=device-width">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="p5.js Cursor Trail with Perlin Noise">
+    <meta property="og:url" content="https://connorpeace.com/art/cursor-v1">
+    <meta name="twitter:card" content="summary_large_image">
 
     <!-- Styles -->
     <link rel="stylesheet" href="../css/gallery.css">
@@ -70,20 +75,22 @@
     </div>
     <div class="main-content">
         <div class="info">
-            <h1>Natural Cursor Trail</h1>
+            <h1>p5.js Cursor Trail with Perlin Noise</h1>
             <p>
-                The color of the dots that follow the cursor are generated using Perlin Noise, and their
-                sizes are normally
-                distributed using p5's randomGaussian() function.
+                The color of the dots that follow the cursor are generated using Perlin Noise, and their sizes are
+                normally distributed using p5's randomGaussian() function.
             </p>
             <p>
-                I store the most recent values of the cursor position in an
-                array, and choose not to draw the newest entries to give the sketch a feeling of following
-                the cursor.
+                I store the 40 most recent cursor positions in an array, and choose not to draw the newest 10 to
+                give the sketch a feeling of following the cursor.
             </p>
-            <p>
-                The combination of these attributes gives the little snake thing a very natural feel :)
-            </p>
+            <pre><code>// Skip the newest 10 positions
+for (let i = 0; i &lt; history.length - 10; i++) {
+  const { color, width, pos } = history[i];
+  fill(...color);
+  circle(...pos, width);
+}</code></pre>
+            <p>The combination of these attributes gives the little snake thing a very natural feel :)</p>
             <a id="show-sketch-controls">Controls</a>
         </div>
         <div class="sketch" id="sketch">

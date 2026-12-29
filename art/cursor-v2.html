@@ -19,10 +19,15 @@
 
     <!-- SEO -->
     <meta charset="UTF-8">
-    <title>Connor Peace - Sketch</title>
+    <title>Dots That Swarm Your Cursor in p5.js – Connor Peace</title>
+    <meta name="description" content="Ten p5.js dots chase the cursor, each with its own size, top speed and acceleration, so they move like a swarm.">
     <link rel="canonical" href="https://connorpeace.com/art/cursor-v2">
     <meta property="og:image" content="./../img/profile.png"/>
     <meta name="viewport" content="width=device-width">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dots That Swarm Your Cursor in p5.js">
+    <meta property="og:url" content="https://connorpeace.com/art/cursor-v2">
+    <meta name="twitter:card" content="summary_large_image">
 
     <!-- Styles -->
     <link rel="stylesheet" href="../css/gallery.css">
@@ -70,11 +75,19 @@
     </div>
     <div class="main-content">
         <div class="info">
-            <h1>Following Cursor v2</h1>
-            <p>This is just a crude modification of an older sketch (Attraction) in an attempt to make a
-                more complex
-                "cursor."</p>
-            <p>'Natural Cursor Trail' is much better, you should go check that one out :)</p>
+            <h1>Dots That Swarm Your Cursor in p5.js</h1>
+            <p>
+                This is just a crude modification of <a href="./attraction">an older sketch</a> in an attempt to
+                make a more complex "cursor."
+            </p>
+            <p>
+                Ten dots accelerate toward the cursor. Each one gets its own size, top speed and acceleration from
+                randomGaussian(), so they spread out into a swarm instead of moving as one.
+            </p>
+            <p>
+                My <a href="./cursor-v1">cursor trail with Perlin noise</a> is much better, you should go check that
+                one out :)
+            </p>
             <a id="show-sketch-controls">Controls</a>
         </div>
         <div class="sketch" id="sketch">

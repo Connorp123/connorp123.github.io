@@ -13,6 +13,7 @@ export const whitney = (p) => {
     p.setup = () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("Outlined squares, circles and triangles step diagonally across a black canvas, growing or shrinking as they go.");
         canvas.mouseClicked(drawTelescope);
         p.frameRate(5);
         p.background(0);

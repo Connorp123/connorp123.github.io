@@ -6,6 +6,7 @@ export const galleryPageTemplate = (p) => {
     p.setup = () => {
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("A white circle follows the cursor on a black canvas.");
         p.fill(255);
     };
 

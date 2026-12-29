@@ -18,6 +18,7 @@ export const snake_game = (p) => {
         // Canvas setup
         canvas = createGalleryCanvas(p);
         setupFullscreenButton(p);
+        p.describe("A game of Snake. A blue snake moves around a green board toward a red square of food.");
         p.frameRate(fps);
         calcBorderValues();
 

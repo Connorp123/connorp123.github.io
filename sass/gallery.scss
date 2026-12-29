@@ -50,6 +50,7 @@ body {
     letter-spacing: 1px;
     text-align: left;
     padding-right: 20px;
+    min-width: 0; // Lets wide code scroll instead of widening the page
 
     h1 {
       font-family: $font-light;
@@ -59,6 +60,15 @@ body {
 
     p {
       font-size: 20px;
+    }
+
+    pre {
+      font-size: 14px;
+      letter-spacing: 0;
+      padding: 10px;
+      border-radius: 10px;
+      background-color: $bg-color-2-light-purple;
+      overflow-x: auto;
     }
   }
 
