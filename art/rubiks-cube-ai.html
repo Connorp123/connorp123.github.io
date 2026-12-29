@@ -19,21 +19,18 @@
 
     <!-- SEO -->
     <meta charset="UTF-8">
-    <title>Connor Peace - Genetic Algorithm Rubik's Cube AI</title>
+    <title>Genetic Algorithm Rubik's Cube Solver – Connor Peace</title>
+    <meta name="description" content="Watch a genetic algorithm try, and mostly fail, to solve a Rubik's Cube by natural selection.">
     <link rel="canonical" href="https://connorpeace.com/art/rubiks-cube-ai">
     <meta property="og:image" content="./../img/profile.png"/>
     <meta name="viewport" content="width=device-width">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Genetic Algorithm Rubik's Cube Solver">
+    <meta property="og:url" content="https://connorpeace.com/art/rubiks-cube-ai">
+    <meta name="twitter:card" content="summary_large_image">
 
     <!-- Styles -->
     <link rel="stylesheet" href="../css/gallery.css">
-
-    <!-- p5 -->
-    <script
-        src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"
-        integrity="sha512-bcfltY+lNLlNxz38yBBm/HLaUB1gTV6I0e+fahbF9pS6roIdzUytozWdnFV8ZnM6cSAG5EbmO0ag0a/fLZSG4Q=="
-        crossorigin="anonymous"
-        referrerpolicy="no-referrer">
-    </script>
 
     <!-- Helpers -->
 
@@ -49,11 +46,7 @@
     </script>
 
     <!-- Sketch -->
-    <script type="module">
-        import { galleryPageTemplate } from "./js/00-gallery-page-template.js";
-
-        new p5(galleryPageTemplate, "sketch");
-    </script>
+    <script type="module" src="./js/rubiks-cube-ai.js"></script>
 </head>
 
 <body>
@@ -70,10 +63,20 @@
     </div>
     <div class="main-content">
         <div class="info">
-            <h1>Rubik's Cube AI Solver Using Natural Selection</h1>
+            <h1>Genetic Algorithm Rubik's Cube Solver</h1>
             <p>This isn't really working unfortunately, but it's fun to watch</p>
-            <p>Haven't been able to get this to work for my new website format, so check it out <a
-                href="../wip/rubiks-cube-ai">here</a></p>
+            <p>
+                Each generation is 100 cubes with 30 moves each. A cube's score is the share of its 48 movable stickers
+                that end up on the right side, and higher scores get more children. A child takes the first part of
+                its moves from one parent and the rest from another, and each move has a 5% chance of changing at random.
+            </p>
+            <p>
+                The starting pattern already scores 50%, so most cubes end up worse than they began. Drag to look
+                around, and scroll or pinch to zoom.
+            </p>
+            <p id="generation-stats">
+                Now playing: generation 1. Its average and best scores show up here when it finishes.
+            </p>
             <a id="show-sketch-controls">Controls</a>
         </div>
         <div class="sketch" id="sketch">

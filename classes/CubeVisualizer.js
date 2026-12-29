@@ -9,6 +9,8 @@ const REPLAY = 3;
 export class CubeVisualizer {
 
     constructor({
+                    container,
+                    label = "",
                     cameraStart,
                     gui,
                     globalState,
@@ -19,6 +21,8 @@ export class CubeVisualizer {
                     loadFromFile = false,
                     framesPerRotation = 60
                 }) {
+        this.container         = container;
+        this.label             = label;
         this.cubesToCreate     = numCubes;
         this.cubes             = [];
         this.finishedCubes     = [];
@@ -68,11 +72,12 @@ export class CubeVisualizer {
      */
 
     basicSetup() {
-        this.scene  = new THREE.Scene();
-        this.canvas = document.querySelector("#canvas");
+        this.scene = new THREE.Scene();
+
+        const {clientWidth, clientHeight} = this.container;
 
         const fov    = 75;
-        const aspect = window.innerWidth / window.innerHeight;
+        const aspect = clientWidth / clientHeight;
         const near   = 0.1;
         const far    = 10000;
 
@@ -81,7 +86,13 @@ export class CubeVisualizer {
         const lightIntensity = 1;
 
         // Create canvas
-        this.renderer = createRenderer({THREE: THREE, canvas: canvas, AA: true});
+        this.renderer = new THREE.WebGLRenderer({antialias: true});
+        this.renderer.setPixelRatio(window.devicePixelRatio);
+        this.renderer.setSize(clientWidth, clientHeight);
+        this.canvas = this.renderer.domElement;
+        this.canvas.setAttribute("role", "img");
+        this.canvas.setAttribute("aria-label", this.label);
+        this.container.appendChild(this.canvas);
 
         // Create camera and move it back slightly
         this.camera            = new THREE.PerspectiveCamera(fov, aspect, near, far);
@@ -101,6 +112,12 @@ export class CubeVisualizer {
             const axesHelper = new THREE.AxesHelper(500);
             this.scene.add(axesHelper);
         }
+    }
+
+    resize(width, height) {
+        this.camera.aspect = width / height;
+        this.camera.updateProjectionMatrix();
+        this.renderer.setSize(width, height);
     }
 
     /***
@@ -160,6 +177,9 @@ export class CubeVisualizer {
     }
 
     removeAllCubes() {
+        [...this.cubes, ...this.finishedCubes].forEach(cube => cube.geometry.dispose());
+        this.cubes         = [];
+        this.finishedCubes = [];
         while (this.scene.children.length) {
             this.scene.remove(this.scene.children[0]);
         }
@@ -263,7 +283,6 @@ export class CubeVisualizer {
             return;
         }
         this.removeAllCubes();
-        this.cubes  = [];
         let cubeGap = 50;
         let minZ    = ((population.length - 1) / 2) * cubeGap * -1;
         let z       = minZ;
