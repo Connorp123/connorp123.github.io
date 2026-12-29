@@ -39,23 +39,41 @@
   font-display: swap;
 }
 body {
-  width: 100%;
-  display: flex;
-  flex-flow: column;
-  justify-content: center;
-  text-align: center;
+  margin: 0;
+  padding: 10px;
   background-color: #D1D1D1;
+}
+body .back-button {
+  position: static;
+}
+body .back-button a {
+  font-size: 20px;
+}
+body main {
+  max-width: 800px;
+  margin: 20px auto 60px;
 }
 body h1 {
   font-size: 40px;
 }
-body iframe {
-  margin-left: auto;
-  margin-right: auto;
-  margin-bottom: 200px;
-  width: 90%;
-  height: 1200px;
-  border: none;
+body h2 {
+  margin: 40px 0 10px;
+  font-size: 30px;
+}
+body h3 {
+  margin: 25px 0 5px;
+  font-family: "Rubik-Medium";
+  font-size: 20px;
+}
+body p, body li {
+  font-size: 18px;
+  line-height: 1.5;
+}
+body ul {
+  padding-left: 25px;
+}
+body .dates {
+  margin: 0;
 }
 
 /*# sourceMappingURL=resume.css.map */
