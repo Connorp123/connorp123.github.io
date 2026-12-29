@@ -39,19 +39,22 @@
   font-display: swap;
 }
 body {
-  width: 100%;
-  display: flex;
-  flex-flow: column;
-  justify-content: center;
+  margin: 0;
+  padding: 10px;
   text-align: center;
   background-color: #D1D1D1;
+}
+body .back-button {
+  position: static;
+  text-align: left;
+}
+body .back-button a {
+  font-size: 20px;
 }
 body h1 {
   font-size: 40px;
 }
 body iframe {
-  margin-left: auto;
-  margin-right: auto;
   margin-bottom: 200px;
   width: 90%;
   height: 1200px;
