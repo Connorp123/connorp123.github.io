@@ -21,7 +21,7 @@
     <meta charset="UTF-8">
     <title>Connor Peace - Hand Detection in p5.js with TensorFlow</title>
     <link rel="canonical" href="https://connorpeace.com/art/hand-attraction">
-    <meta property="og:image" content="./../img/profile.png"/>
+    <meta property="og:image" content="https://connorpeace.com/static/img/thumbnails/hand-attraction.jpg">
     <meta name="viewport" content="width=device-width">
 
     <!-- Styles -->
@@ -48,12 +48,8 @@
 
     <!-- Page Setup -->
     <script type="module">
-        import {
-            setGalleryButtonUrls,
-            createGalleryPageHelpButton,
-        } from "./js/helpers/gallery-page-helper.js";
+        import { createGalleryPageHelpButton } from "./js/helpers/gallery-page-helper.js";
 
-        setGalleryButtonUrls();
         createGalleryPageHelpButton(["click to toggle the debug view"]);
     </script>
 
@@ -75,7 +71,7 @@
 
 <div class="gallery">
     <div class="back-button">
-        <a href="../index">connorpeace.com</a>
+        <a href="../">connorpeace.com</a> / <a href="./">all sketches</a>
     </div>
     <div class="main-content">
         <div class="info">
@@ -90,8 +86,8 @@
         </div>
     </div>
     <div class="controls">
-        <button id="back">back</button>
-        <button id="forward">forward</button>
+        <a id="back" href="./easiest-snake-game" rel="prev">&larr;&nbsp;Easiest Snake Game</a>
+        <a id="forward" href="./random-number-visualizer" rel="next">Random Number Visualizer&nbsp;&rarr;</a>
     </div>
     <footer>gallery design inspired by <a href="https://www.codepalette.net/" target="_blank"
                                           rel="noopener noreferrer">https://www.codepalette.net/</a>
