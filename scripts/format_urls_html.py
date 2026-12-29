@@ -15,8 +15,11 @@ def process_html_files():
 def get_canonical_url(file_path, root_directory):
     content_root = "https://connorpeace.com"
     relative_path = os.path.relpath(file_path, root_directory).replace("\\", "/")
-    if relative_path.endswith("index.html"):
-        return f"{content_root}/{os.path.dirname(relative_path)}/".rstrip("/")
+    if relative_path == "index.html":
+        return content_root
+    elif relative_path.endswith("/index.html"):
+        # GitHub Pages redirects /folder to /folder/, so the canonical needs the final slash
+        return f"{content_root}/{os.path.dirname(relative_path)}/"
     else:
         return f"{content_root}/{relative_path}".replace(".html", "")
 

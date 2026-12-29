@@ -1,62 +1,82 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://connorpeace.com</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/resume</loc>
+        <lastmod>2026-06-11</lastmod>
     </url>
     <url>
-        <loc>https://connorpeace.com/art</loc>
+        <loc>https://connorpeace.com/art/</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/attraction</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/cursor-v1</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/cursor-v2</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/dfs</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/easiest-snake-game</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/face-attraction</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/hand-attraction</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/primary-layers</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/random-number-visualizer</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/rapid-bubbles</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/rubiks-cube</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/rubiks-cube-ai</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/seattle-temp-viz</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/text-particles</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/tiles</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/whitney</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://connorpeace.com/art/word-vomit</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
 </urlset>

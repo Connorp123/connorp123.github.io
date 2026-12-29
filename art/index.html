@@ -19,40 +19,18 @@
 
     <!-- SEO -->
     <meta charset="UTF-8">
-    <title>Connor Peace - Attraction</title>
-    <link rel="canonical" href="https://connorpeace.com/art">
-    <meta property="og:image" content="./../img/profile.png"/>
+    <title>p5.js Sketches and Generative Art – Connor Peace</title>
+    <meta name="description" content="Interactive sketches made with p5.js and Three.js: particles, Perlin noise, maze search, face and hand tracking, a game and weather data.">
+    <link rel="canonical" href="https://connorpeace.com/art/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="p5.js Sketches and Generative Art">
+    <meta property="og:url" content="https://connorpeace.com/art/">
+    <meta property="og:image" content="https://connorpeace.com/static/img/thumbnails/attraction.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="viewport" content="width=device-width">
 
     <!-- Styles -->
     <link rel="stylesheet" href="../css/gallery.css">
-
-    <!-- p5 -->
-    <script
-        src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"
-        integrity="sha512-bcfltY+lNLlNxz38yBBm/HLaUB1gTV6I0e+fahbF9pS6roIdzUytozWdnFV8ZnM6cSAG5EbmO0ag0a/fLZSG4Q=="
-        crossorigin="anonymous"
-        referrerpolicy="no-referrer">
-    </script>
-
-    <!-- Helpers -->
-
-    <!-- Sketch -->
-    <script type="module">
-        import {
-            setGalleryButtonUrls,
-            createGalleryPageHelpButton,
-        } from "./js/helpers/gallery-page-helper.js";
-        import { attraction } from "./js/attraction.js";
-
-        setGalleryButtonUrls();
-        createGalleryPageHelpButton([
-            "Click - Spawn a ball",
-            "C - Clear all balls",
-            "B - Toggle background re-draw",
-        ]);
-        new p5(attraction, "sketch");
-    </script>
 </head>
 
 <body>
@@ -65,24 +43,120 @@
 
 <div class="gallery">
     <div class="back-button">
-        <a href="../index">connorpeace.com</a>
+        <a href="../">connorpeace.com</a>
     </div>
-    <div class="main-content">
-        <div class="info">
-            <h1>Attraction</h1>
-            <p>One of my all-time favorites, and an iteration of one of the first sketches I created</p>
-            <p>People tend to like this one the most with trails (hit 'b')</p>
-            <a id="show-sketch-controls">Controls</a>
-        </div>
-        <div class="sketch" id="sketch">
-            <button id="fullscreen">⛶</button>
-        </div>
-
-    </div>
-    <div class="controls">
-        <button id="back">back</button>
-        <button id="forward">forward</button>
-    </div>
+    <main class="sketch-index">
+        <h1>p5.js Sketches and Generative Art</h1>
+        <p>
+            These are interactive sketches I made for fun, most of them with p5.js. They play with particles, Perlin
+            noise, search algorithms, and face and hand tracking. Pick one and try it out!
+        </p>
+        <!-- Written by scripts/build_gallery.py from gallery-pages.js -->
+        <ul class="sketches">
+            <li>
+                <a href="./attraction">
+                    <img src="../static/img/thumbnails/attraction.jpg" alt="" width="1200" height="630">
+                    <span>Attraction</span>
+                </a>
+            </li>
+            <li>
+                <a href="./cursor-v1">
+                    <img src="../static/img/thumbnails/cursor-v1.jpg" alt="" width="1200" height="630">
+                    <span>Natural Cursor Trail</span>
+                </a>
+            </li>
+            <li>
+                <a href="./rapid-bubbles">
+                    <img src="../static/img/thumbnails/rapid-bubbles.jpg" alt="" width="1200" height="630">
+                    <span>Concentric Circles</span>
+                </a>
+            </li>
+            <li>
+                <a href="./whitney">
+                    <img src="../static/img/thumbnails/whitney.jpg" alt="" width="1200" height="630">
+                    <span>John Whitney Inspired Telescopic Shapes</span>
+                </a>
+            </li>
+            <li>
+                <a href="./word-vomit">
+                    <img src="../static/img/thumbnails/word-vomit.jpg" alt="" width="1200" height="630">
+                    <span>Word Vomit</span>
+                </a>
+            </li>
+            <li>
+                <a href="./text-particles">
+                    <img src="../static/img/thumbnails/text-particles.jpg" alt="" width="1200" height="630">
+                    <span>Text Particles</span>
+                </a>
+            </li>
+            <li>
+                <a href="./tiles">
+                    <img src="../static/img/thumbnails/tiles.jpg" alt="" width="1200" height="630" loading="lazy">
+                    <span>Pleasing Tile Pattern</span>
+                </a>
+            </li>
+            <li>
+                <a href="./primary-layers">
+                    <img src="../static/img/thumbnails/primary-layers.jpg" alt="" width="1200" height="630" loading="lazy">
+                    <span>Layering Primary Colors to Create an Image</span>
+                </a>
+            </li>
+            <li>
+                <a href="./easiest-snake-game">
+                    <img src="../static/img/thumbnails/easiest-snake-game.jpg" alt="" width="1200" height="630" loading="lazy">
+                    <span>Easiest Snake Game</span>
+                </a>
+            </li>
+            <li>
+                <a href="./hand-attraction">
+                    <img src="../static/img/thumbnails/hand-attraction.jpg" alt="" width="1200" height="630" loading="lazy">
+                    <span>Hand Detection with TensorFlow</span>
+                </a>
+            </li>
+            <li>
+                <a href="./random-number-visualizer">
+                    <img src="../static/img/thumbnails/random-number-visualizer.jpg" alt="" width="1200" height="630" loading="lazy">
+                    <span>Random Number Visualizer</span>
+                </a>
+            </li>
+            <li>
+                <a href="./face-attraction">
+                    <img src="../static/img/thumbnails/face-attraction.jpg" alt="" width="1200" height="630" loading="lazy">
+                    <span>Attracting to Your Face</span>
+                </a>
+            </li>
+            <li>
+                <a href="./dfs">
+                    <img src="../static/img/thumbnails/dfs.jpg" alt="" width="1200" height="630" loading="lazy">
+                    <span>Depth-First Search Visualization</span>
+                </a>
+            </li>
+            <li>
+                <a href="./cursor-v2">
+                    <img src="../static/img/thumbnails/cursor-v2.jpg" alt="" width="1200" height="630" loading="lazy">
+                    <span>Following Cursor v2</span>
+                </a>
+            </li>
+            <li>
+                <a href="./seattle-temp-viz">
+                    <img src="../static/img/thumbnails/seattle-temp-viz.jpg" alt="" width="1200" height="630" loading="lazy">
+                    <span>Daily Highs and Lows - Seattle</span>
+                </a>
+            </li>
+            <li>
+                <a href="./rubiks-cube">
+                    <img src="../static/img/thumbnails/rubiks-cube.jpg" alt="" width="1200" height="630" loading="lazy">
+                    <span>Rubik's Cube Simulator</span>
+                </a>
+            </li>
+            <li>
+                <a href="./rubiks-cube-ai">
+                    <img src="../static/img/thumbnails/rubiks-cube-ai.jpg" alt="" width="1200" height="630" loading="lazy">
+                    <span>Rubik's Cube AI Solver Using Natural Selection</span>
+                </a>
+            </li>
+        </ul>
+    </main>
     <footer>gallery design inspired by <a href="https://www.codepalette.net/" target="_blank"
                                           rel="noopener noreferrer">https://www.codepalette.net/</a>
     </footer>

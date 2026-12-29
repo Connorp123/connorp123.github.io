@@ -21,7 +21,7 @@
     <meta charset="UTF-8">
     <title>Connor Peace - Text Particles</title>
     <link rel="canonical" href="https://connorpeace.com/art/text-particles">
-    <meta property="og:image" content="./../img/profile.png"/>
+    <meta property="og:image" content="https://connorpeace.com/static/img/thumbnails/text-particles.jpg">
     <meta name="viewport" content="width=device-width">
 
     <!-- Styles -->
@@ -39,12 +39,8 @@
 
     <!-- Page Setup -->
     <script type="module">
-        import {
-            setGalleryButtonUrls,
-            createGalleryPageHelpButton,
-        } from "./js/helpers/gallery-page-helper.js";
+        import { createGalleryPageHelpButton } from "./js/helpers/gallery-page-helper.js";
 
-        setGalleryButtonUrls();
         createGalleryPageHelpButton([
             "1 - Return to start",
             "R - Toggle repel",
@@ -73,7 +69,7 @@
 
 <div class="gallery">
     <div class="back-button">
-        <a href="../index">connorpeace.com</a>
+        <a href="../">connorpeace.com</a> / <a href="./">all sketches</a>
     </div>
     <div class="main-content">
         <div class="info">
@@ -93,8 +89,8 @@
         </div>
     </div>
     <div class="controls">
-        <button id="back">back</button>
-        <button id="forward">forward</button>
+        <a id="back" href="./word-vomit" rel="prev">&larr;&nbsp;Word Vomit</a>
+        <a id="forward" href="./tiles" rel="next">Pleasing Tile Pattern&nbsp;&rarr;</a>
     </div>
     <footer>gallery design inspired by <a href="https://www.codepalette.net/" target="_blank"
                                           rel="noopener noreferrer">https://www.codepalette.net/</a>

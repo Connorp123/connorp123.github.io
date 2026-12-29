@@ -1,9 +1,11 @@
+// The sketches in the gallery, in order. scripts/build_gallery.py turns this into links.
 export const galleryPages = [
-    "attraction", // also index
+    "attraction",
     "cursor-v1",
     "rapid-bubbles",
     "whitney",
     "word-vomit",
+    "text-particles",
     "tiles",
     "primary-layers",
     "easiest-snake-game",

@@ -9,7 +9,7 @@ body {
 
 .gallery {
   display: grid;
-  grid-template-rows: 50px auto 50px 50px;
+  grid-template-rows: 50px auto minmax(50px, auto) 50px;
   grid-template-columns: 1fr minmax(500px, 1000px) 1fr;
   justify-content: space-between;
   grid-gap: 1rem;
@@ -129,6 +129,56 @@ body {
   }
 }
 
+// The list of sketches at /art/
+.sketch-index {
+  grid-column: 2;
+  grid-row: 2 / span 2;
+
+  border: 1px solid $bg-color-dark-grey;
+  padding: 30px;
+  border-radius: 15px;
+  background-color: $bg-color-light-grey;
+  letter-spacing: 1px;
+
+  h1 {
+    font-family: $font-light;
+    padding: 0;
+    margin: 0;
+  }
+
+  p {
+    font-size: 20px;
+  }
+
+  .sketches {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 30px 20px;
+    padding: 0;
+    margin: 30px 0 0;
+    list-style: none;
+  }
+
+  a {
+    display: block;
+    text-decoration: none;
+
+    &:hover span {
+      text-decoration: underline;
+      text-underline-offset: 5px;
+      text-decoration-thickness: 1px;
+    }
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+}
+
 .controls {
   grid-row: 3;
   grid-column: 2;
@@ -136,15 +186,15 @@ body {
   grid-template-columns: auto auto;
   justify-content: space-between;
   align-items: start;
+  gap: 20px;
 
-  button {
-    padding: 20px 40px;
+  a {
+    padding: 20px 30px;
+    border: 1px solid $bg-color-dark-grey;
     border-radius: 10px;
     background-color: $bg-color-2-light-purple;
-
-    &:hover {
-      cursor: pointer;
-    }
+    font-size: 16px;
+    text-decoration: none;
   }
 
   #back {
@@ -153,6 +203,7 @@ body {
 
   #forward {
     grid-column: 2;
+    text-align: right;
   }
 }
 
@@ -193,5 +244,9 @@ footer, footer a, footer a:visited {
     #sketch {
       justify-self: center;
     }
+  }
+
+  .sketch-index h1 {
+    font-size: 28px;
   }
 }

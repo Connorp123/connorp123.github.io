@@ -97,7 +97,7 @@ body {
 
 .gallery {
   display: grid;
-  grid-template-rows: 50px auto 50px 50px;
+  grid-template-rows: 50px auto minmax(50px, auto) 50px;
   grid-template-columns: 1fr minmax(500px, 1000px) 1fr;
   justify-content: space-between;
   grid-gap: 1rem;
@@ -202,6 +202,48 @@ body {
   cursor: pointer;
 }
 
+.sketch-index {
+  grid-column: 2;
+  grid-row: 2 / span 2;
+  border: 1px solid #625F63;
+  padding: 30px;
+  border-radius: 15px;
+  background-color: #F4F4F5;
+  letter-spacing: 1px;
+}
+.sketch-index h1 {
+  font-family: "Rubik-Light";
+  padding: 0;
+  margin: 0;
+}
+.sketch-index p {
+  font-size: 20px;
+}
+.sketch-index .sketches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 30px 20px;
+  padding: 0;
+  margin: 30px 0 0;
+  list-style: none;
+}
+.sketch-index a {
+  display: block;
+  text-decoration: none;
+}
+.sketch-index a:hover span {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
+}
+.sketch-index img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
 .controls {
   grid-row: 3;
   grid-column: 2;
@@ -209,20 +251,22 @@ body {
   grid-template-columns: auto auto;
   justify-content: space-between;
   align-items: start;
+  gap: 20px;
 }
-.controls button {
-  padding: 20px 40px;
+.controls a {
+  padding: 20px 30px;
+  border: 1px solid #625F63;
   border-radius: 10px;
   background-color: #E2E0F5;
-}
-.controls button:hover {
-  cursor: pointer;
+  font-size: 16px;
+  text-decoration: none;
 }
 .controls #back {
   grid-column: 1;
 }
 .controls #forward {
   grid-column: 2;
+  text-align: right;
 }
 
 footer {
@@ -256,6 +300,9 @@ footer, footer a, footer a:visited {
   }
   .main-content #sketch {
     justify-self: center;
+  }
+  .sketch-index h1 {
+    font-size: 28px;
   }
 }
 

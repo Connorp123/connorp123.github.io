@@ -21,7 +21,7 @@
     <meta charset="UTF-8">
     <title>Connor Peace - Attraction</title>
     <link rel="canonical" href="https://connorpeace.com/art/attraction">
-    <meta property="og:image" content="./../img/profile.png"/>
+    <meta property="og:image" content="https://connorpeace.com/static/img/thumbnails/attraction.jpg">
     <meta name="viewport" content="width=device-width">
 
     <!-- Styles -->
@@ -39,13 +39,9 @@
 
     <!-- Sketch -->
     <script type="module">
-        import {
-            setGalleryButtonUrls,
-            createGalleryPageHelpButton,
-        } from "./js/helpers/gallery-page-helper.js";
+        import { createGalleryPageHelpButton } from "./js/helpers/gallery-page-helper.js";
         import { attraction } from "./js/attraction.js";
 
-        setGalleryButtonUrls();
         createGalleryPageHelpButton([
             "Click - Spawn a ball",
             "C - Clear all balls",
@@ -65,7 +61,7 @@
 
 <div class="gallery">
     <div class="back-button">
-        <a href="../index">connorpeace.com</a>
+        <a href="../">connorpeace.com</a> / <a href="./">all sketches</a>
     </div>
     <div class="main-content">
         <div class="info">
@@ -80,8 +76,7 @@
 
     </div>
     <div class="controls">
-        <button id="back">back</button>
-        <button id="forward">forward</button>
+        <a id="forward" href="./cursor-v1" rel="next">Natural Cursor Trail&nbsp;&rarr;</a>
     </div>
     <footer>gallery design inspired by <a href="https://www.codepalette.net/" target="_blank"
                                           rel="noopener noreferrer">https://www.codepalette.net/</a>

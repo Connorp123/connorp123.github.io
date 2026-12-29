@@ -2,8 +2,11 @@ name: Format URLs
 
 on:
   push:
+    branches:
+      - main
     paths:
-      - '*.html'
+      - '**.html'
+      - 'gallery-pages.js'
       - 'sitemap.xml'
 
 jobs:
@@ -13,11 +16,17 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v3
+        with:
+          fetch-depth: 0 # The sitemap's dates come from the commit history
 
       - name: Set up Python
         uses: actions/setup-python@v4
         with:
           python-version: '3.x'
+
+      - name: Build gallery links
+        run: |
+          python scripts/build_gallery.py
 
       - name: Format html urls
         run: |

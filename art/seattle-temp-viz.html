@@ -21,7 +21,7 @@
     <meta charset="UTF-8">
     <title>Connor Peace - Temperature Visualizer for Seattle</title>
     <link rel="canonical" href="https://connorpeace.com/art/seattle-temp-viz">
-    <meta property="og:image" content="./../img/profile.png"/>
+    <meta property="og:image" content="https://connorpeace.com/static/img/thumbnails/seattle-temp-viz.jpg">
     <meta name="viewport" content="width=device-width">
 
     <!-- Styles -->
@@ -39,12 +39,8 @@
 
     <!-- Page Setup -->
     <script type="module">
-        import {
-            setGalleryButtonUrls,
-            createGalleryPageHelpButton,
-        } from "./js/helpers/gallery-page-helper.js";
+        import { createGalleryPageHelpButton } from "./js/helpers/gallery-page-helper.js";
 
-        setGalleryButtonUrls();
         createGalleryPageHelpButton(["Click - Toggle all years at once"]);
     </script>
 
@@ -66,7 +62,7 @@
 
 <div class="gallery">
     <div class="back-button">
-        <a href="../index">connorpeace.com</a>
+        <a href="../">connorpeace.com</a> / <a href="./">all sketches</a>
     </div>
     <div class="main-content">
         <div class="info">
@@ -80,8 +76,8 @@
         </div>
     </div>
     <div class="controls">
-        <button id="back">back</button>
-        <button id="forward">forward</button>
+        <a id="back" href="./cursor-v2" rel="prev">&larr;&nbsp;Following Cursor v2</a>
+        <a id="forward" href="./rubiks-cube" rel="next">Rubik's Cube Simulator&nbsp;&rarr;</a>
     </div>
     <footer>gallery design inspired by <a href="https://www.codepalette.net/" target="_blank"
                                           rel="noopener noreferrer">https://www.codepalette.net/</a>
